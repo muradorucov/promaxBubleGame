@@ -1,0 +1,96 @@
+
+
+.container {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.col {
+  padding: 20px;
+  margin: 10px;
+  background-color: bisque;
+  border: 3px solid rgb(204, 250, 0);
+  border-radius: 5px;
+  position: relative;
+}
+
+.stop-overlay {
+  width: 570px;
+  height: 500px;
+  position: absolute;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0);
+  display: none;
+}
+
+.game-display {
+  width: 570px;
+  height: 500px;
+  position: relative;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 2px 4px 20px 1px rgb(45 45 45 / 13%);
+  border-radius: 10px;
+}
+
+.ballon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: blue;
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+}
+
+.user-name,
+.score,
+.high-score {
+  font-size: 29px;
+  font-family: cursive;
+  margin-bottom: 20px;
+}
+.game-management{
+  width: 250px;
+}
+
+.game-management button {
+  cursor: pointer;
+  width: 48%;
+  height: 60px;
+  font-size: 18px;
+  background-color: #5664e0;
+  border: 1px solid rgb(63, 63, 253);
+  border-radius: 7px;
+  color: #fff;
+}
+
+
+.control-btns,
+.level-btns {
+  margin: 40px 0;
+}
+.level-btns{
+  display: flex;
+  gap: 10px;
+}
+.level-btns button {
+  width: 32%;
+  height: 50px;
+  background-color: #92da0b;
+}
+
+.game-management button:disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+
+
+.reset-btn button {
+  width: 100%;
+  height: 50px;
+  background-color: #ce3e3e;
+}
