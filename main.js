@@ -67,7 +67,7 @@ function generateBallon() {
 
 function gameOver() {
   const ballons = document.querySelectorAll(".ballon");
-  if (ballons.length >= 5) {
+  if (ballons.length >= 50) {
     clearInterval(interval);
     display.innerHTML = "";
     userUpdate();
@@ -196,6 +196,7 @@ function usersRender() {
 
 function userUpdate() {
   const foundUser = users.find(usr => usr.name === userName);
+
   if (selectLevel == 0) {
     foundUser.easy = totalScore
   } else if (selectLevel == 1) {
@@ -203,6 +204,8 @@ function userUpdate() {
   } else if (selectLevel == 2) {
     foundUser.hard = totalScore
   }
+  console.log("Upd", foundUser);
+
   localStorage.setItem("users", JSON.stringify(users))
   usersRender()
 }
